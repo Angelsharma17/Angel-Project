@@ -1,13 +1,13 @@
+package PATTERNS;
 import java.util.Scanner;
 
-public class tripattern {
+public class Pattern12 {
+    
     public static void main(String[] args) {
         Scanner var = new Scanner(System.in);
         int n = var.nextInt();
-
-        int spaces = n - 1;
+        int spaces = n - 1 ;
         int nst = 1;
-        int spaces2 = n - 1;
 
         int row = 1;
         while (row <= n) {
@@ -16,29 +16,27 @@ public class tripattern {
                 System.out.print(" ");
                 nsp++;
             }
-            int val = row;
             int cst = 1;
             while (cst <= nst) {
-                System.out.print(val);
-                if (cst <= nst / 2 ) {
-                    val++;
+                if (cst %2==0 ){
+                    System.out.print("!");
                 } else {
-                    val--;
+                System.out.print("*" );
                 }
-                 cst++;
+                cst++;
             }
             int nsp2 = 1;
-            while (nsp2 <= spaces2) {
-                System.out.print(" ");
+            while (nsp2 <= spaces) {
+                System.out.print("\t");
                 nsp2++;
             }
             System.out.println();
-            spaces--;
-            nst = nst + 2;
-            spaces2--;
+            spaces = spaces - 1;
+            nst = nst + 2 ;
             row++;
         }
-        var.close();
-    }
 
+    }
 }
+    
+
