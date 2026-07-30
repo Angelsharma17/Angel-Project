@@ -4,6 +4,7 @@ public class demo {
      static int val =20; // global variable
     public static void main(String[] args) {
         // FUNCTION CALLS
+        // Types of functions
 
         addition();
         System.out.println(" fxn w/oparameters");
