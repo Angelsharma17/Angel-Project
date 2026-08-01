@@ -2,6 +2,8 @@ package ARRAYS;
 
 public class array {
     public static void main(String[] args) {
+        
+
         //declare an array of integers
         int [] arr = null;
         System.out.println(arr);
@@ -40,19 +42,25 @@ public class array {
             System.out.println(val);
         }
         // swap values in an array
+        // swap2 
+    
         int i =0;
         int j = 2;
-        System.out.println("Before Swap: " + arr[i] + " " + arr[j]);
-        int result = Swap(i,j);
-        System.out.println("After Swap" + arr[i] + " " + arr[j]);
-
-        public static int Swap( int i, int j){
-            int temp = arr[i] ;
-            arr[i] = arr[j];
-            arr[j] = temp;
-        }
-            return result;
-        }
-
+        System.out.println("Before Swap: " + arr[i] + "," + arr[j]);
+        Swap(arr, i, j);
+        System.out.println("After Swap: " + arr[i] + "," + arr[j]);
     }
+      
+    public static void Swap(int[] arr, int i, int j) {
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
+
+        System.out.println("After Swap: " + arr[i] + "," + arr[j]);
+    }
+} 
+      
+      
+
+
 
