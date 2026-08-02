@@ -1,6 +1,7 @@
 package ARRAYS;
 
 import java.util.Scanner;
+// take array input from users
 
 public class arrayops {
      static Scanner scn = new Scanner(System.in); // global scanner object
